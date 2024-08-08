@@ -1,4 +1,4 @@
-# Instalación
+# Instalation
 
 Follow these steps to install my Neovim setup:
 
