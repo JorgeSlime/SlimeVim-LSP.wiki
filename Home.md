@@ -10,7 +10,7 @@ Esta wiki contiene documentación detallada sobre mi configuración de Neovim. A
 
 ## Índice
 
-- [Instalación](https://github.com/tu_usuario/nvim-config/wiki/Instalacion)
+- [Instalación](https://github.com/JorgeSlime/SlimeVim-LSP/wiki/Instalacion)
 - [Mapeos de Teclas](https://github.com/tu_usuario/nvim-config/wiki/Mapeos-de-Teclas)
 - [Plugins](https://github.com/tu_usuario/nvim-config/wiki/Plugins)
 - [Ajustes Personalizados](https://github.com/tu_usuario/nvim-config/wiki/Ajustes-Personalizados)
