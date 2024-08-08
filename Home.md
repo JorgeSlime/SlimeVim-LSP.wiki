@@ -1,4 +1,4 @@
-# Bienvenido a mi configuración de Neovim
+# Welcome To My Nvim Setup 
 
 Esta wiki contiene documentación detallada sobre mi configuración de Neovim. Aquí encontrarás información sobre:
 
