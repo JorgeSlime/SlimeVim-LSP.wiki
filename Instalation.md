@@ -1,11 +1,11 @@
-# Instalation
+# # Instalation
 
 Follow these steps to install my Neovim setup:
 
 1. Clone Repository!
 
   It's very Easy!
-  First check if you have created the __"nvim"__ folder within __~/.config/__ next:
+  First check if you have created the __"nvim"__ folder within `~/.config/` next:
 
   Execute the command in your terminal for the clone repository:   
   ```
@@ -23,3 +23,8 @@ Don't forget check the requeriments.
 - a [Nerd Font](https://www.nerdfonts.com/) **_(optional)_**
 - GCC >=**13.2.1** (for compile your programs in C++ 17 onwars)
 - Nodejs >= **0.7.2**
+
+
+## Basic Configurations
+
+Dado que estamos tranajando con el gestor de paquetes Lazy podemos revisar el la ruta `~config/nvim/lua/plugged/`  en esa ruta se puede modificar todos y cada uno de los plugins o añadir mas a gusto 
