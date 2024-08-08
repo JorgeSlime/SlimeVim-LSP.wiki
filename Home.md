@@ -11,11 +11,11 @@ Esta wiki contiene documentación detallada sobre mi configuración de Neovim. A
 ## Índice
 
 - [Instalación](https://github.com/JorgeSlime/SlimeVim-LSP/wiki/Instalation)
-- [Mapeos de Teclas](https://github.com/tu_usuario/nvim-config/wiki/Mapeos-de-Teclas)
+- [Mapeos de Teclas](https://github.com/tu_usuario/nvim-config/wiki/Mappings)
 - [Plugins](https://github.com/tu_usuario/nvim-config/wiki/Plugins)
-- [Ajustes Personalizados](https://github.com/tu_usuario/nvim-config/wiki/Ajustes-Personalizados)
+- [Ajustes Personalizados](https://github.com/tu_usuario/nvim-config/wiki/Personal )
 - [Scripting y Automatización](https://github.com/tu_usuario/nvim-config/wiki/Scripting-y-Automatizacion)
-- [Funciones para CP]()
+
 
 
 
