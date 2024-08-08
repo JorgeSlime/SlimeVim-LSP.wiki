@@ -1,6 +1,6 @@
 # Instalación
 
-Sigue estos pasos para instalar mi configuración de Neovim:
+Follow these steps to install my Neovim setup:
 
 1. Clone Repository!
 
